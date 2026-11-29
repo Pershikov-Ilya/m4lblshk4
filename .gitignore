@@ -1,0 +1,10 @@
+.venv/
+.venv-modern/
+__pycache__/
+.idea/
+models/*
+!models/manifest.json
+.cache/
+.downloads/
+outputs/
+*.zip
